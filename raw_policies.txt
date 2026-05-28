@@ -1,0 +1,745 @@
+ALL_W11-Security Baseline CIS Office-User
+Device configuration profile
+Device and user check-in status
+Succeeded Error Conflict Not applicable In Progress
+2023 0 0 569 0
+View report
+Properties
+Basics
+Name ALL_W11-Security Baseline CIS Office-User
+Description 2026-01-08: Control how Office handles form-based sign-in prompts (User) -
+Changed from Block all prompts to Show prompts only for allowed hosts;
+Specify hosts allowed to show form-based sign-in prompts to users: (User):
+teamraum.hessen.de
+Platform Windows
+Assignments
+Included groups
+Group Status Filter Filter mode
+All users Active ALL_W11-DevicesOnly Include
+Excluded groups
+Group Status
+CO_EM_User_OfficeMacrosAddInsEnabled Active
+KYN-TST-User-PKolodka-Test Active
+PRD_CO_CL_M365-Apps_doc-xls-allow Active
+Scope tags
+Selected tags Entwicklung
+Produktion
+Configuration settings
+Microsoft Access 2016
+Miscellaneous
+Default file format (User) Enabled
+Access 2007
+Do not prompt to convert older
+databases (User)
+Disabled
+Tools | Security
+Modal Trust Decision Only (User) Disabled
+Application Settings > Web Options - General
+Underline hyperlinks (User) Enabled
+Application Settings > Security > Trust Center
+Disable all with notification
+Block macros from running in Office files
+from the Internet (User)
+Enabled
+Disable Trust Bar Notification for
+unsigned application add-ins and block
+them (User)
+Enabled
+Require that application add-ins are
+signed by Trusted Publisher (User)
+Enabled
+VBA Macro Notification Settings (User) Enabled
+Application Settings > Security > Trust Center > Trusted Locations
+Allow Trusted Locations on the network
+(User)
+Enabled
+Microsoft Excel 2016
+Data Recovery
+Do not show data extraction options
+when opening corrupt workbooks (User)
+Disabled
+Excel Options > Security
+Disable all with notification
+Force file extension to match file type
+(User)
+Enabled
+Always match file type
+Scan encrypted macros in Excel Open
+XML workbooks (User)
+Enabled
+Scan encrypted macros (default)
+Turn off file validation (User) Disabled
+WEBSERVICE Function Notification
+Settings (User)
+Enabled
+Excel Options > Security > Trust Center
+Disable all with notification
+Block Excel XLL Add-ins that come from
+an untrusted source (User)
+Disabled
+Block macros from running in Office files
+from the Internet (User)
+Disabled
+Prevent Excel from running XLM macros
+(User)
+Disabled
+Require that application add-ins are
+signed by Trusted Publisher (User)
+Enabled
+Disable Trust Bar Notification for
+unsigned application add-ins and block
+them (User)
+Enabled
+Store macro in Personal Macro
+Workbook by default (User)
+Enabled
+Trust access to Visual Basic Project (User) Enabled
+VBA Macro Notification Settings (User) Enabled
+Excel Options > Security > Trust Center > External Content
+Always prevent untrusted Microsoft
+Query files from opening (User)
+Enabled
+Don’t allow Dynamic Data Exchange
+(DDE) server launch in Excel (User)
+Enabled
+Don’t allow Dynamic Data Exchange
+(DDE) server lookup in Excel (User)
+Enabled
+Excel Options > Security > Trust Center > File Block Settings
+dBase III / IV files (User) Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Dif and Sylk files (User) Enabled
+Dif and Sylk files (User) Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Excel 2 macrosheets and add-in files
+(User)
+Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Excel 2 worksheets (User) Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Excel 3 macrosheets and add-in files
+(User)
+Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Excel 3 worksheets (User) Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Excel 4 macrosheets and add-in files
+(User)
+Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Excel 4 workbooks (User) Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Excel 4 worksheets (User) Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Excel 95 workbooks (User) Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Excel 95-97 workbooks and templates
+(User)
+Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Excel 97-2003 workbooks and templates
+(User)
+Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Set default file block behavior (User) Enabled
+Blocked files are not opened
+Web pages and Excel 2003 XML
+spreadsheets (User)
+Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Excel Options > Security > Trust Center > Protected View
+Always open untrusted database files in
+Protected View (User)
+Enabled
+Do not open files from the Internet zone
+in Protected View (User)
+Disabled
+Do not open files in unsafe locations in
+Protected View (User)
+Disabled
+Set document behavior if file validation
+fails (User)
+Enabled
+Open in Protected View
+Checked: Allow edit. Unchecked: Do not
+allow edit. (User)
+False
+Turn off Protected View for attachments
+opened from Outlook (User)
+Disabled
+Excel Options > Security > Trust Center > Trusted Locations
+Excel Options > Security > Trust Center > Trusted Locations
+Allow Trusted Locations on the network
+(User)
+Enabled
+Excel Options > Save
+Default file format (User) Enabled
+Save Excel files as (User) Excel Workbook (*.xlsx)
+Disable AutoRepublish (User) Enabled
+Do not show AutoRepublish warning
+alert (User)
+Disabled
+Excel Options > Autocorrect Options
+Internet and network paths as hyperlinks
+(User)
+Disabled
+Excel Options > Advanced
+Ask to update automatic links (User) Enabled
+Excel Options > Advanced > General
+Load pictures from Web pages not
+created in Excel (User)
+Disabled
+Microsoft Office 2016
+Customize
+Disable UI extending from documents
+and templates (User)
+Disabled
+Document Information Panel
+Document Information Panel Beaconing
+UI (User)
+Enabled
+Always show UI
+Manage Restricted Permissions
+Allow users with earlier versions of Office
+to read with browsers... (User)
+Disabled
+Always expand groups in Office when
+restricting permission for documents
+(User)
+Enabled
+Always require users to connect to verify
+permission (User)
+Enabled
+Never allow users to specify groups when
+restricting permission for documents
+(User)
+Enabled
+Prevent users from changing permissions
+on rights managed content (User)
+Disabled
+Miscellaneous
+Block signing into Office (User) Enabled
+Block signing into Office (User) Org ID only
+Control Blogging (User) Enabled
+All blogging disabled
+Office 2016 Converters
+Block opening of pre-release versions of
+file formats new to Excel 2016 through
+the Compatibility Pack for Office 2016
+and Excel 2016 Converter (User)
+Enabled
+and Excel 2016 Converter (User)
+Block opening of pre-release versions of
+file formats new to PowerPoint 2016
+through the Compatibility Pack for Office
+2016 and PowerPoint 2016 Converter
+(User)
+Enabled
+Present Online
+Remove Office Presentation Service from
+the list of online presentation services in
+PowerPoint and Word (User)
+Enabled
+Security Settings
+ActiveX Control Initialization (User) Enabled
+ActiveX Control Initialization: (User) 6
+Allow Basic Authentication prompts from
+network proxies (User)
+Disabled
+Allow VBA to load typelib references by
+path from untrusted intranet locations
+(User)
+Disabled
+Automation Security (User) Enabled
+Set the Automation Security level (User) Macros enabled (default)
+Control how Office handles form-based
+sign-in prompts (User)
+Enabled
+Behavior: (User) Show prompts only from allowed hosts
+Specify hosts allowed to show form-
+based sign-in prompts to users: (User)
+teamraum.hessen.de
+Disable additional security checks on
+VBA library references that may refer to
+unsafe locations on the local machine
+(User)
+Disabled
+Disable all Trust Bar notifications for
+security issues (User)
+Disabled
+Disable password to open UI (User) Disabled
+Encryption mode for Information Rights
+Management (IRM) (User)
+Enabled
+IRM Encryption Mode: (User) Cipher Block Chaining (CBC)
+Encryption type for password protected
+Office 97-2003 files (User)
+Enabled
+Encryption type: (User) Microsoft Enhanced RSA and AES Cryptographic Provider,AES
+256,256
+Enabled
+Encryption type for password protected
+Office Open XML files (User)
+Encryption type: (User) Load Controls in Forms3 (User) Microsoft Enhanced RSA and AES Cryptographic Provider,AES
+256,256
+Enabled
+Load Controls in Forms3: (User) 4
+Macro Runtime Scan Scope (User) Enabled
+Enable for all documents
+Protect document metadata for
+password protected files (User)
+Enabled
+Protect document metadata for rights
+managed Office Open XML Files (User)
+Enabled
+Suppress hyperlink warnings (User) Disabled
+Security Settings > Trust Center
+Allow mix of policy and user locations Disabled
+Allow mix of policy and user locations
+(User)
+Disabled
+Server Settings
+Disable the Office client from polling the
+SharePoint Server for published links
+(User)
+Enabled
+Signing
+Legacy format signatures (User) Disabled
+Suppress external signature services
+menu item (User)
+Enabled
+Smart Documents (Word, Excel)
+Disable Smart Document's use of
+manifests (User)
+Enabled
+Trust Center
+Automatically receive small updates to
+improve reliability (User)
+Disabled
+Disable Opt-in Wizard on first run (User) Enabled
+Enable Customer Experience
+Improvement Program (User)
+Disabled
+Send Office Feedback (User) Disabled
+Send personal information (User) Disabled
+Tools | Options | General | Web Options... > Files
+Open Office documents as read/write
+while browsing (User)
+Disabled
+Services > Fax
+Disable Internet Fax feature (User) Enabled
+Microsoft Outlook 2016
+Folder Home Pages for Outlook Special Folders
+Do not allow Home Page URL to be set in
+folder Properties (User)
+Enabled
+Meeting Workspace
+Disable user entries to server list (User) Enabled
+Check to disable users from adding
+entries to server list (User)
+Publish default, disallow others
+Outlook Social Connector
+Turn off Outlook Social Connector (User) Enabled
+Security
+Disable 'Remember password' for
+Internet e-mail accounts (User)
+Enabled
+Do not automatically sign replies (User) Disabled
+Prompt user to choose security settings if
+default settings fail (User)
+Disabled
+Security > Automatic Picture Download Settings
+Automatically download content for e-
+mail from people in Safe Senders and
+Disabled
+mail from people in Safe Senders and
+Safe Recipients Lists (User)
+Block Trusted Zones (User) Enabled
+Display pictures and external content in
+HTML e-mail (User)
+Enabled
+Do not permit download of content from
+safe zones (User)
+Enabled
+Security > Cryptography
+Do not display 'Publish to GAL' button
+(User)
+Enabled
+Do not provide Continue option on
+Encryption warning dialog boxes (User)
+Enabled
+Message Formats (User) Enabled
+Support the following message formats:
+(User)
+S/MIME
+S/MIME interoperability with external
+clients: (User)
+Enabled
+Behavior for handling S/MIME messages:
+(User)
+Handle internally
+Security > Cryptography > Signature Status dialog box
+Attachment Secure Temporary Folder
+(User)
+Disabled
+Missing CRLs (User) Enabled
+Indicate a missing CRL as a(n): (User) Error
+Missing root certificates (User) Enabled
+Indicate a missing root certificate as a(n):
+Error
+(User)
+Promote Level 2 errors as errors, not
+warnings (User)
+Disabled
+Security > Security Form Settings
+The "Outlook Security Mode" policy controls how security settings in Outlook are enforced. To manage any of the
+dependent Outlook security policies using Microsoft Endpoint Manager, Office cloud policy service, or Group
+policy this policy must be enabled and the Outlook Security Policy dropdown set to "Use Outlook Security Group
+Policy".
+Outlook Security Mode (User) Enabled
+Allow Active X One Off Forms (User) Enabled
+Sets which ActiveX controls to allow. Load only Outlook Controls
+Allow hyperlinks in suspected phishing e-
+mail messages (User)
+Disabled
+Allow scripts in one-off Outlook forms
+(User)
+Disabled
+Allow users to demote attachments to
+Level 2 (User)
+Disabled
+Authentication with Exchange Server
+(User)
+Select the authentication with Exchange
+server. (User)
+Enabled
+Kerberos Password Authentication
+Configure Outlook object model prompt
+when accessing an address book (User)
+Enabled
+Guard behavior: (User) Automatically Approve
+Configure Outlook object model prompt
+When accessing the Formula property of
+a UserProperty object (User)
+Enabled
+Automatically Approve
+Guard behavior: (User) Automatically Approve
+Configure Outlook object model prompt
+when executing Save As (User)
+Enabled
+Guard behavior: (User) Automatically Approve
+Configure Outlook object model prompt
+when reading address information (User)
+Enabled
+Guard behavior: (User) Automatically Approve
+Configure Outlook object model prompt
+when responding to meeting and task
+requests (User)
+Enabled
+Guard behavior: (User) Automatically Approve
+Configure Outlook object model prompt
+when sending mail (User)
+Enabled
+Guard behavior: (User) Automatically Approve
+Display Level 1 attachments (User) Enabled
+Do not allow Outlook object model
+scripts to run for public folders (User)
+Disabled
+Do not allow Outlook object model
+scripts to run for shared folders (User)
+Disabled
+Enable RPC encryption (User) Enabled
+Include Internet in Safe Zones for
+Automatic Picture Download (User)
+Disabled
+Junk E-mail protection level (User) Enabled
+Select level: (User) No Protection
+Minimum encryption settings (User) Enabled
+Minimum encryption settings (User)
+Minimum key size (in bits): (User) Outlook Security Policy: (User) 256
+Use Outlook Security Group Policy
+Prevent users from customizing
+attachment security settings (User)
+Enabled
+Remove file extensions blocked as Level
+1 (User)
+Removed Extensions: (User)
+Enabled
+Remove file extensions blocked as Level
+2 (User)
+Disabled
+Retrieving CRLs (Certificate Revocation
+Lists) (User)
+Enabled
+When online always retreive the CRL
+Security setting for macros (User) Enabled
+Security Level (User) Set Outlook object model custom actions
+execution prompt (User)
+Enabled
+Warn for signed, disable unsigned
+When executing a custom action: (User) Automatically Deny
+Signature Warning (User) Enabled
+Signature Warning (User) Always warn about invalid signatures
+Use Unicode format when dragging e-
+mail message to file system (User)
+Disabled
+Security > Security Form Settings > Attachment Security
+Do not prompt about Level 1 Disabled
+Do not prompt about Level 1
+attachments when closing an item (User)
+Disabled
+Do not prompt about Level 1
+attachments when sending an item (User)
+Disabled
+Security > Trust Center
+Apply macro security settings to macros,
+add-ins and additional actions (User)
+Disabled
+Outlook Options > Preferences > Junk E-mail
+Add e-mail recipients to users' Safe
+Senders Lists (User)
+Disabled
+Hide Junk Mail UI (User) Disabled
+Trust e-mail from contacts (User) Disabled
+Outlook Options > Preferences > Calendar Options > Office.com Sharing
+Service
+Access to published calendars (User) Disabled
+Prevent publishing to a DAV server (User) Enabled
+Prevent publishing to Office.com (User) Enabled
+Restrict level of calendar details users can
+publish (User)
+Enabled
+Disables 'Full details' and 'Limited details'
+Restrict upload method (User) Enabled
+Outlook Options > Other
+Make Outlook the default program for E-
+Enabled
+mail, Contacts, and Calendar (User)
+Outlook Options > Other > Advanced
+Do not allow folders in non-default
+stores to be set as folder home pages
+(User)
+Enabled
+Outlook Options > Mail Format > Internet Formatting
+Plain text options (User) Disabled
+Miscellaneous > PST Settings
+PST Null Data on Delete (User) Enabled
+Account Settings > RSS Feeds
+Download full text of articles as HTML
+attachments (User)
+Disabled
+Synchronize Outlook RSS Feeds with
+Common Feed List (User)
+Disabled
+Turn off RSS feature (User) Enabled
+Account Settings > Internet Calendars
+Automatically download attachments
+(User)
+Disabled
+Do not include Internet Calendar
+integration in Outlook (User)
+Enabled
+Account Settings > Exchange
+Do not allow users to change
+permissions on folders (User)
+Disabled
+Microsoft PowerPoint 2016
+PowerPoint Options > Security
+Make hidden markup visible (User) Enabled
+Run Programs (User) Enabled
+disable (don't run any programs)
+Scan encrypted macros in PowerPoint
+Open XML presentations (User)
+Enabled
+Scan encrypted macros (default)
+Turn off file validation (User) Disabled
+Unblock automatic download of linked
+images (User)
+Disabled
+PowerPoint Options > Security > Trust Center
+Disable all with notification
+Block macros from running in Office files
+from the Internet (User)
+Enabled
+Require that application add-ins are
+signed by Trusted Publisher (User)
+Enabled
+Disable Trust Bar Notification for
+unsigned application add-ins and block
+them (User)
+Enabled
+Trust access to Visual Basic Project (User) Enabled
+VBA Macro Notification Settings (User) Enabled
+VBA Macro Notification Settings (User) Enabled
+PowerPoint Options > Security > Trust Center > File Block Settings
+PowerPoint 97-2003 presentations,
+shows, templates and add-in files (User)
+Enabled
+File block setting: (User) Open/Save blocked, use open policy
+PowerPoint beta converters (User) Enabled
+File block setting: (User) Save blocked
+Set default file block behavior (User) Enabled
+Blocked files are not opened
+PowerPoint Options > Security > Trust Center > Protected View
+Do not open files from the Internet zone
+in Protected View (User)
+Disabled
+Do not open files in unsafe locations in
+Protected View (User)
+Disabled
+Set document behavior if file validation
+fails (User)
+Enabled
+Open in Protected View
+Checked: Allow edit. Unchecked: Do not
+allow edit. (User)
+False
+Turn off Protected View for attachments
+opened from Outlook (User)
+Disabled
+PowerPoint Options > Security > Trust Center > Trusted Locations
+Allow Trusted Locations on the network Enabled
+(User)
+PowerPoint Options > Save
+Save PowerPoint files as (User) PowerPoint Presentation (*.pptx)
+Default file format (User) Enabled
+Microsoft Project 2016
+Project Options > Security > Trust Center
+Disable all with notification
+Allow Trusted Locations on the network
+(User)
+Disabled
+Block macros from running in Office files
+from the internet (User)
+Enabled
+Require that application add-ins are
+signed by Trusted Publisher (User)
+Enabled
+Disable Trust Bar Notification for
+unsigned application add-ins and block
+them (User)
+Disabled
+VBA Macro Notification Settings (User) Enabled
+Microsoft Publisher 2016
+Security
+By UI (prompted)
+Publisher Automation Security Level
+(User)
+Enabled
+Security > Trust Center
+Disable all with notification
+Block macros from running in Office files
+from the internet (User)
+Enabled
+Require that application add-ins are
+signed by Trusted Publisher (User)
+Enabled
+Disable Trust Bar Notification for
+unsigned application add-ins (User)
+Enabled
+VBA Macro Notification Settings (User) Enabled
+Microsoft Visio 2016
+Visio Options > Security > Trust Center
+Disable all with notification
+Allow Trusted Locations on the network
+(User)
+Enabled
+Block macros from running in Office files
+from the Internet (User)
+Enabled
+Require that application add-ins are
+signed by Trusted Publisher (User)
+Enabled
+Disable Trust Bar Notification for
+unsigned application add-ins and block
+them (User)
+Disabled
+VBA Macro Notification Settings (User) Enabled
+Microsoft Word 2016
+Word Options > Security
+------------------------------------------------------------------------
+Make hidden markup visible (User) Enabled
+Turn off file validation (User) Disabled
+Word Options > Security > Trust Center
+Disable all with notification
+Block macros from running in Office files
+from the Internet (User)
+Enabled
+Dynamic Data Exchange (User) Disabled
+Require that application add-ins are
+signed by Trusted Publisher (User)
+Enabled
+Disable Trust Bar Notification for
+unsigned application add-ins and block
+them (User)
+Enabled
+Scan encrypted macros in Word Open
+XML documents (User)
+Enabled
+Scan encrypted macros (default)
+Trust access to Visual Basic Project (User) Disabled
+VBA Macro Notification Settings (User) Enabled
+Word Options > Security > Trust Center > File Block Settings
+Set default file block behavior (User) Enabled
+Blocked files are not opened
+Word 2 and earlier binary documents
+and templates (User)
+Enabled
+File block setting: (User) Open/Save blocked, use open policy
+File block setting: (User) Open/Save blocked, use open policy
+Word 2000 binary documents and
+templates (User)
+Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Word 2003 binary documents and
+templates (User)
+Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Word 2007 and later binary documents
+and templates (User)
+Enabled
+File block setting: (User) Open/Save blocked, use open policy
+Word 6.0 binary documents and
+templates (User)
+File block setting: (User) Enabled
+Word 95 binary documents and
+templates (User)
+File block setting: (User) Word 97 binary documents and
+templates (User)
+File block setting: (User) Word XP binary documents and
+templates (User)
+File block setting: (User) Open/Save blocked, use open policy
+Enabled
+Open/Save blocked, use open policy
+Enabled
+Open/Save blocked, use open policy
+Enabled
+Open/Save blocked, use open policy
+Word Options > Security > Trust Center > Protected View
+Do not open files from the Internet zone
+in Protected View (User)
+Disabled
+Do not open files in unsafe locations in
+Protected View (User)
+Disabled
+Set document behavior if file validation
+fails (User)
+Enabled
+Open in Protected View
+Checked: Allow edit. Unchecked: Do not
+allow edit. (User)
+False
+Turn off Protected View for attachments
+opened from Outlook (User)
+Disabled
+Word Options > Security > Trust Center > Trusted Locations
+Allow Trusted Locations on the network
+(User)
+Enabled
+Word Options > Save
+Save Word files as (User) Word Document (*.docx)
+Default file format (User) Enabled
+Word Options > Display
+Hidden text (User) Enabled
+Word Options > Advanced
+Update automatic links at Open (User) Disabled

@@ -1,2 +1,1 @@
-# intunepolicymaker
-make polisiees that can be applied with api or graph 
+This repository contains scripts and JSON definitions for managing Intune policies.

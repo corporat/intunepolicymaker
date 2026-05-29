@@ -1,0 +1,2663 @@
+{
+    "name": "ALL_W11-Office-User-Consolidated",
+    "description": "Consolidated policy from ALL_W11-Security Baseline CIS Office-User and ALL_W11-Office-User. Mapped properties with children into a single payload.",
+    "platforms": "windows10",
+    "technologies": "mdm",
+    "roleScopeTagIds": [
+        "0"
+    ],
+    "settings": [
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_dbase",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_dbase_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_difandsylk",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_difandsylk_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel2macro",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel2macro_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel2worksheet",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel2worksheet_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel3macro",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel3macro_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel3worksheet",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel3worksheet_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel4macro",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel4macro_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel4workbook",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel4workbook_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel4worksheet",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel4worksheet_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel95workbook",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel95workbook_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel9597workbook",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel9597workbook_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel972003workbook",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_excel972003workbook_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_setdefblock",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_setdefblock_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_webpagesandexcel2003xml",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_fileblock_webpagesandexcel2003xml_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word2andearlier",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word2andearlier_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word60",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word60_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word95",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word95_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word97",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word97_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word2000",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word2000_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word2003",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word2003_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word2007andlater",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_fileblock_word2007andlater_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_fileblock_wordxp",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_fileblock_wordxp_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_fileblock_setdefblock",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_fileblock_setdefblock_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_fileblock_powerpoint972003",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_fileblock_powerpoint972003_3"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_fileblock_powerpointbetaconverters",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_fileblock_powerpointbetaconverters_2"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_fileblock_setdefblock",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_fileblock_setdefblock_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_protectedview_alwaysopenuntrusteddatabase",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_protectedview_alwaysopenuntrusteddatabase_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_protectedview_donotopenfrominternet",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_protectedview_donotopenfrominternet_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_protectedview_donotopenunsafe",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_protectedview_donotopenunsafe_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_protectedview_setdocumentbehavioriffilevalidationfails",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_protectedview_setdocumentbehavioriffilevalidationfails_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_protectedview_turnoffprotectedviewforattachments",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_protectedview_turnoffprotectedviewforattachments_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_protectedview_donotopenfrominternet",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_protectedview_donotopenfrominternet_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_protectedview_donotopenunsafe",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_protectedview_donotopenunsafe_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_protectedview_setdocumentbehavioriffilevalidationfails",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_protectedview_setdocumentbehavioriffilevalidationfails_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_protectedview_turnoffprotectedviewforattachments",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_protectedview_turnoffprotectedviewforattachments_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_protectedview_donotopenfrominternet",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_protectedview_donotopenfrominternet_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_protectedview_donotopenunsafe",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_protectedview_donotopenunsafe_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_protectedview_setdocumentbehavioriffilevalidationfails",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_protectedview_setdocumentbehavioriffilevalidationfails_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_protectedview_turnoffprotectedviewforattachments",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_protectedview_turnoffprotectedviewforattachments_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_blockmacrosoninternetfiles",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_blockmacrosoninternetfiles_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_blockmacrosoninternetfiles",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_blockmacrosoninternetfiles_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_blockmacrosoninternetfiles",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_blockmacrosoninternetfiles_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_blockmacrosoninternetfiles",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_blockmacrosoninternetfiles_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_publisher_security_trustcenter_blockmacrosoninternetfiles",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_publisher_security_trustcenter_blockmacrosoninternetfiles_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_visio_security_trustcenter_blockmacrosoninternetfiles",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_visio_security_trustcenter_blockmacrosoninternetfiles_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_project_security_trustcenter_blockmacrosoninternetfiles",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_project_security_trustcenter_blockmacrosoninternetfiles_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_access_security_trustcenter_blockmacrosoninternetfiles",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_access_security_trustcenter_blockmacrosoninternetfiles_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_disablealladdins",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_disablealladdins_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_requireaddinsig",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_requireaddinsig_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_requireaddinsig",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_requireaddinsig_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_requireaddinsig",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_requireaddinsig_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_requireaddinsig",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_requireaddinsig_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_publisher_security_trustcenter_requireaddinsig",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_publisher_security_trustcenter_requireaddinsig_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_visio_security_trustcenter_requireaddinsig",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_visio_security_trustcenter_requireaddinsig_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_project_security_trustcenter_requireaddinsig",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_project_security_trustcenter_requireaddinsig_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_access_security_trustcenter_requireaddinsig",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_access_security_trustcenter_requireaddinsig_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_vbamacronotificationsettings",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_vbamacronotificationsettings_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_vbamacronotificationsettings",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_vbamacronotificationsettings_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_vbamacronotificationsettings",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_vbamacronotificationsettings_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_publisher_security_trustcenter_vbamacronotificationsettings",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_publisher_security_trustcenter_vbamacronotificationsettings_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_visio_security_trustcenter_vbamacronotificationsettings",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_visio_security_trustcenter_vbamacronotificationsettings_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_project_security_trustcenter_vbamacronotificationsettings",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_project_security_trustcenter_vbamacronotificationsettings_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_access_security_trustcenter_vbamacronotificationsettings",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_access_security_trustcenter_vbamacronotificationsettings_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_disabletrustbarnotification",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_disabletrustbarnotification_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_disabletrustbarnotification",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_disabletrustbarnotification_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_disabletrustbarnotification",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_disabletrustbarnotification_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_publisher_security_trustcenter_disabletrustbarnotification",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_publisher_security_trustcenter_disabletrustbarnotification_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_visio_security_trustcenter_disabletrustbarnotification",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_visio_security_trustcenter_disabletrustbarnotification_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_project_security_trustcenter_disabletrustbarnotification",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_project_security_trustcenter_disabletrustbarnotification_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_access_security_trustcenter_disabletrustbarnotification",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_access_security_trustcenter_disabletrustbarnotification_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_preventexcelxlmmacros",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_preventexcelxlmmacros_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_storemacroinpersonalmacroworkbook",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_storemacroinpersonalmacroworkbook_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_trustaccesstovisualbasicproject",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_trustaccesstovisualbasicproject_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_trustaccesstovisualbasicproject",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_trustaccesstovisualbasicproject_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_trustaccesstovisualbasicproject",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_trustaccesstovisualbasicproject_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_scanencryptedmacros",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_scanencryptedmacros_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_scanencryptedmacros",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_scanencryptedmacros_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_scanencryptedmacros",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_scanencryptedmacros_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_dontallowddeserverlaunch",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_dontallowddeserverlaunch_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_dontallowddeserverlookup",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_dontallowddeserverlookup_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_dynamicdataexchange",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_dynamicdataexchange_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_activexcontrolinitialization",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_activexcontrolinitialization_6"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_automationsecurity",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_automationsecurity_2"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_disablealltrustbarnotifications",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_disablealltrustbarnotifications_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_macroruntimescanscope",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_macroruntimescanscope_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_suppresshyperlinkwarnings",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_suppresshyperlinkwarnings_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_turnofferrorreportingforfilesthatfailfilevalidation",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_turnofferrorreportingforfilesthatfailfilevalidation_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_protectdocumentmetadata",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_protectdocumentmetadata_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_protectdocumentmetadataforrightsmanaged",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_protectdocumentmetadataforrightsmanaged_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_trustcenter_blocktrustedzones",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_trustcenter_blocktrustedzones_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_trustcenter_displaypictures",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_trustcenter_displaypictures_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_trustcenter_donotpermitdownloadfromsafezones",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_trustcenter_donotpermitdownloadfromsafezones_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_trustcenter_includeinternetinsafezones",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_trustcenter_includeinternetinsafezones_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_trustcenter_includeintranetinsafezones",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_trustcenter_includeintranetinsafezones_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_outlooksecuritymode",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_outlooksecuritymode_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_allowuserscustomizingattachmentsecurity",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_allowuserscustomizingattachmentsecurity_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_customformsecurity_allowscriptsinoneoffforms",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_customformsecurity_allowscriptsinoneoffforms_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_customformsecurity_setoutlookobjectmodelcustomactionsprompt",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_customformsecurity_setoutlookobjectmodelcustomactionsprompt_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptaddressbook",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptaddressbook_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptformulaproperty",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptformulaproperty_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptsaveas",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptsaveas_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptreadingaddressinformation",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptreadingaddressinformation_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptrespondingmeetingrequests",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptrespondingmeetingrequests_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptsendingmail",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configureoutlookobjectmodelpromptsendingmail_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configuresimplemapimessageopeningprompt",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configuresimplemapimessageopeningprompt_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configuresimplemapinameresolutionprompt",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configuresimplemapinameresolutionprompt_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configuresimplemapisendingprompt",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_configuresimplemapisendingprompt_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_trustedaddins_configuretrustedaddins",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_programmaticsecurity_trustedaddins_configuretrustedaddins_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_attachmentsecurity_allowuserstodemoteattachments",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_attachmentsecurity_allowuserstodemoteattachments_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_attachmentsecurity_displaylevel1attachments",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_formsettings_attachmentsecurity_displaylevel1attachments_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_donotdisplaypublishtogalbutton",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_donotdisplaypublishtogalbutton_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_ensurealls_mimesignedmessageshavealabel",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_ensurealls_mimesignedmessageshavealabel_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_repliesorforwardstosigned_encryptedmessagesaresigned_encrypted",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_repliesorforwardstosigned_encryptedmessagesaresigned_encrypted_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_requestans_mimereceiptforallsmimesignedmessages",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_requestans_mimereceiptforallsmimesignedmessages_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_runinfipscompliantmode",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_runinfipscompliantmode_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_signaturewarning",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_signaturewarning_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_signaturestatusdialogbox_missingrootcertificates",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_signaturestatusdialogbox_missingrootcertificates_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_signaturestatusdialogbox_retrievingcrls",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_security_cryptography_signaturestatusdialogbox_retrievingcrls_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_preferences_searchoptions_preventinstallationpromptswhenwindowsdesktopsearchcomponentisnotpresent",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_preferences_searchoptions_preventinstallationpromptswhenwindowsdesktopsearchcomponentisnotpresent_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_preferences_junkemail_junkemailprotectionlevel",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_preferences_junkemail_junkemailprotectionlevel_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_recurringitemconfiguration_disablethenoenddateoptionforrecurringitems",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_recurringitemconfiguration_disablethenoenddateoptionforrecurringitems_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_recurringitemconfiguration_specifytotalnumberofdaysinarecurringmeetingorappointment",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_recurringitemconfiguration_specifytotalnumberofdaysinarecurringmeetingorappointment_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_office.comsharingservice_accesstopublishedcalendars",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_office.comsharingservice_accesstopublishedcalendars_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_office.comsharingservice_preventpublishingtoadavserver",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_office.comsharingservice_preventpublishingtoadavserver_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_office.comsharingservice_preventpublishingtooffice.com",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_office.comsharingservice_preventpublishingtooffice.com_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_office.comsharingservice_restrictlevelofcalendardetailsuserscanpublish",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_office.comsharingservice_restrictlevelofcalendardetailsuserscanpublish_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_free_busyoptions_preventusersfromchangingmonthsoffree_busyinformationbeingpublished",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_free_busyoptions_preventusersfromchangingmonthsoffree_busyinformationbeingpublished_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_free_busyoptions_internetfree_busyoptions",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_preferences_calendaroptions_free_busyoptions_internetfree_busyoptions_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_other_autoarchive_autoarchivesettings",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_other_autoarchive_autoarchivesettings_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_other_autoarchive_changethecriteriathatoutlookusestoarchivedifferentitemtypes",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_other_autoarchive_changethecriteriathatoutlookusestoarchivedifferentitemtypes_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_other_autoarchive_disablefile_archive",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_other_autoarchive_disablefile_archive_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_donotallowoutlookobjectmodelscriptstorunforpublicfolders",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_donotallowoutlookobjectmodelscriptstorunforpublicfolders_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_donotallowoutlookobjectmodelscriptstorunforsharedfolders",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_donotallowoutlookobjectmodelscriptstorunforsharedfolders_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_preventsavingsyncconflicts",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_preventsavingsyncconflicts_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_savecalendarsyncconflicts",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_savecalendarsyncconflicts_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_saverssconflicts",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_saverssconflicts_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_turnonloggingforallconflicts",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_turnonloggingforallconflicts_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_useunicodeformatwhendragginge-mailmessagetofilesystem",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_other_advanced_useunicodeformatwhendragginge-mailmessagetofilesystem_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_delegates_storedeleteditemsinownersmailboxinsteadofdelegatesmailbox",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_delegates_storedeleteditemsinownersmailboxinsteadofdelegatesmailbox_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_sharepointlists_logsharepointsyncrequestsandresponses",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_sharepointlists_logsharepointsyncrequestsandresponses_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_automaticallyconfigureprofilebasedonactivedirectoryprimarysmtpaddress",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_automaticallyconfigureprofilebasedonactivedirectoryprimarysmtpaddress_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_donotcreatenewostfileonupgrade",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_donotcreatenewostfileonupgrade_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_donotvalidatepersonalcontactgroupswhensendinge-mailmessages",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_donotvalidatepersonalcontactgroupswhensendinge-mailmessages_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_enablerpcencryption",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_enablerpcencryption_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_cachedexchangemode_cachedexchangemode",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_cachedexchangemode_cachedexchangemode_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_cachedexchangemode_usecachedexchangemodefornewandexistingoutlookprofiles",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_exchange_cachedexchangemode_usecachedexchangemodefornewandexistingoutlookprofiles_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_e-mail_preventsavingcredentialsforbasicauthenticationpolicy",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_accountsettings_e-mail_preventsavingcredentialsforbasicauthenticationpolicy_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_blockgal",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_blockgal_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_blocknetworkactivity",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_blocknetworkactivity_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_blocksocialnetworkcontact",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_blocksocialnetworkcontact_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_disableofficeconnections",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_disableofficeconnections_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_donotallowon-demandactivitysynchronization",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_donotallowon-demandactivitysynchronization_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_donotshowsocialnetworkinfo-bars",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_donotshowsocialnetworkinfo-bars_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_turnoffoutlooksocialconnector",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_socialconnector_turnoffoutlooksocialconnector_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_miscellaneous_disableofficescreen",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_miscellaneous_disableofficescreen_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_firstrun_disablefirstrunmovie",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_firstrun_disablefirstrunmovie_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_firstrun_disablefirstrun",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_firstrun_disablefirstrun_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_turnontelemetry",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_turnontelemetry_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_sendofficefeedback",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_sendofficefeedback_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_enablecustomerexperienceimprovementprogram",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_enablecustomerexperienceimprovementprogram_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_sendpersonalinformation",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_sendpersonalinformation_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_allowincludingscreenshotwithofficefeedback",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_allowincludingscreenshotwithofficefeedback_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_allowtheuseofadditionaloptionalconnectedexperiencesinoffice",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_allowtheuseofadditionaloptionalconnectedexperiencesinoffice_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_allowtheuseofconnectedexperiencesinoffice",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_allowtheuseofconnectedexperiencesinoffice_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_allowtheuseofconnectedexperiencesinofficethatanalyzecontent",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_allowtheuseofconnectedexperiencesinofficethatanalyzecontent_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_allowtheuseofconnectedexperiencesinofficethatdownloadonlinecontent",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_allowtheuseofconnectedexperiencesinofficethatdownloadonlinecontent_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_automaticallyreceivesmallupdatestoimprovereliability",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_automaticallyreceivesmallupdatestoimprovereliability_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_configurethelevelofclientsoftwarediagnosticdatasentbyofficetomicrosoft",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_configurethelevelofclientsoftwarediagnosticdatasentbyofficetomicrosoft_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetry_disableopt-inwizardonfirstrun",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetry_disableopt-inwizardonfirstrun_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_officeapplicationstoexcludefromofficetelemetryagentreporting",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_officeapplicationstoexcludefromofficetelemetryagentreporting_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_officesolutionstoexcludefromofficetelemetryagentreporting",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_officesolutionstoexcludefromofficetelemetryagentreporting_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_specifycustomtagsforofficetelemetrydata",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_specifycustomtagsforofficetelemetrydata_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_specifytheuncpathtostoreofficetelemetrydata",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_specifytheuncpathtostoreofficetelemetrydata_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_turnondatauploadingforofficetelemetryagent",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_turnondatauploadingforofficetelemetryagent_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_turnonprivacysettingsinofficetelemetryagent",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_turnonprivacysettingsinofficetelemetryagent_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_turnontelemetrydatacollection",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_telemetrydashboard_turnontelemetrydatacollection_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_customize_disableuiextendingfromdocumentsandtemplates",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_customize_disableuiextendingfromdocumentsandtemplates_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_downloadingframeworkcomponents_hidemissingcomponentdownloadhyperlinks",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_downloadingframeworkcomponents_hidemissingcomponentdownloadhyperlinks_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_help_federatedsearchforhelp",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_help_federatedsearchforhelp_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_improvederrorreporting_stopreportingerrormessages",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_improvederrorreporting_stopreportingerrormessages_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_improvederrorreporting_stopreportingnon-criticalerrors",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_improvederrorreporting_stopreportingnon-criticalerrors_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_managerestrictedpermissions_alwaysrequireuserstoconnecttoverifypermission",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_managerestrictedpermissions_alwaysrequireuserstoconnecttoverifypermission_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_microsoftsaveaspdfandxpsadd-ins_disableinclusionofdocumentpropertiesinpdfandxpsoutput",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_microsoftsaveaspdfandxpsadd-ins_disableinclusionofdocumentpropertiesinpdfandxpsoutput_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_microsoftsaveaspdfandxpsadd-ins_enforcepdfcompliancewithiso19005-1(pdf_a)",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_microsoftsaveaspdfandxpsadd-ins_enforcepdfcompliancewithiso19005-1(pdf_a)_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_miscellaneous_blocksigningintooffice",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_miscellaneous_blocksigningintooffice_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_miscellaneous_donottrackdocumenteditingtime",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_miscellaneous_donottrackdocumenteditingtime_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_miscellaneous_donotuploadmediafiles",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_miscellaneous_donotuploadmediafiles_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_miscellaneous_donotvalidateprintersbeforeusingthem",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_miscellaneous_donotvalidateprintersbeforeusingthem_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_miscellaneous_enablesmartresume",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_miscellaneous_enablesmartresume_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_miscellaneous_suppressrecommendedsettingsdialog",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_miscellaneous_suppressrecommendedsettingsdialog_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_presentonline_removeofficepresentationservicefromthelistofonlinepresentationservicesinpowerpointandword",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_presentonline_removeofficepresentationservicefromthelistofonlinepresentationservicesinpowerpointandword_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_presentonline_restrictprogrammaticaccessforcreatingonlinepresentationsinpowerpointandword",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_presentonline_restrictprogrammaticaccessforcreatingonlinepresentationsinpowerpointandword_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_serversettings_disabletheofficeclientfrompollingthesharepointserverforpublishedlinks",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_serversettings_disabletheofficeclientfrompollingthesharepointserverforpublishedlinks_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_smartdocuments(word,excel)_disablesmartdocumentsuseofmanifests",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_smartdocuments(word,excel)_disablesmartdocumentsuseofmanifests_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_subscriptionactivation_donotshowmanageaccountlinkforsubscriptionlicenses.",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_subscriptionactivation_donotshowmanageaccountlinkforsubscriptionlicenses._1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_tools_options_general_weboptions..._disablewebtemplatesinfile_newandontheofficestartscreen",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_tools_options_general_weboptions..._disablewebtemplatesinfile_newandontheofficestartscreen_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_tools_options_general_weboptions..._hidealloffice-providedtemplatesontheofficestartscreenandinfile_new",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_tools_options_general_weboptions..._hidealloffice-providedtemplatesontheofficestartscreenandinfile_new_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_tools_options_spelling_proofingdatacollection_improveproofingtools",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_tools_options_spelling_proofingdatacollection_improveproofingtools_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_services_fax_disableinternetfaxfeature",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_services_fax_disableinternetfaxfeature_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_lync_preventusersfromrunning",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_lync_preventusersfromrunning_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_lync_allowstorageofuserpasswords",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_lync_allowstorageofuserpasswords_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_access_miscellaneous_clearcacheonclose",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_access_miscellaneous_clearcacheonclose_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_tools_compareandmergedocuments_legalblackline",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_tools_compareandmergedocuments_legalblackline_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_miscellaneous_useonlinetranslationdictionaries",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_miscellaneous_useonlinetranslationdictionaries_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_wordoptions_security_turnofffilevalidation",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_wordoptions_security_turnofffilevalidation_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_onenote_onenoteoptions_password_lockpasswordprotectedsectionsafteruserhasntworkedonthemforatime",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_onenote_onenoteoptions_password_lockpasswordprotectedsectionsafteruserhasntworkedonthemforatime_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_onenote_onenoteoptions_password_lockpasswordprotectedsectionsassoonasinavigateawayfromthem",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_onenote_onenoteoptions_password_lockpasswordprotectedsectionsassoonasinavigateawayfromthem_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_onenote_onenoteoptions_other_numberofdaysbeforewarningthatserverisinaccessible",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_onenote_onenoteoptions_other_numberofdaysbeforewarningthatserverisinaccessible_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_onenote_onenoteoptions_e-mail_attachembeddedfilestotheemailmessageasseparatefiles",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_onenote_onenoteoptions_e-mail_attachembeddedfilestotheemailmessageasseparatefiles_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_visio_visiooptions_save_savedocuments_promptfordocumentpropertiesonfirstsave",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_visio_visiooptions_save_savedocuments_promptfordocumentpropertiesonfirstsave_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_exceloptions_security_performfilevalidationonpivotcaches",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_exceloptions_security_performfilevalidationonpivotcaches_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_exceloptions_security_turnofffilevalidation",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_exceloptions_security_turnofffilevalidation_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_exceloptions_security_webservicefunctionnotificationsettings",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_exceloptions_security_webservicefunctionnotificationsettings_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_exceloptions_save_disableautorepublish",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_exceloptions_save_disableautorepublish_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_exceloptions_advanced_asktoupdateautomaticlinks",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_exceloptions_advanced_asktoupdateautomaticlinks_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_exceloptions_advanced_general_loadpicturesfromwebpagesnotcreatedinexcel",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_exceloptions_advanced_general_loadpicturesfromwebpagesnotcreatedinexcel_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_powerpointoptions_security_runprograms",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_powerpointoptions_security_runprograms_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_powerpointoptions_security_turnofffilevalidation",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_powerpointoptions_security_turnofffilevalidation_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_access_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_access_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_visio_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_visio_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork_1"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_project_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_project_security_trustcenter_trustedlocations_allowtrustedlocationsonthenetwork_0"
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_disableitemsinuserinterface_custom_disablecommands",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_disableitemsinuserinterface_custom_disablecommands_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_disableitemsinuserinterface_custom_disablecommands_software_policies_microsoft_office_16.0_word_disabledcmdbaritemslist",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "26800, 24235, 15791"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_trustcenter_formbasedsignin_action",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_trustcenter_formbasedsignin_action_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_trustcenter_formbasedsignin_action_software_policies_microsoft_office_16.0_common_trustcenter_formbasedsignin_host_list",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "teamraum.hessen.de"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_setminimumpasswordlength",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_setminimumpasswordlength_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_setminimumpasswordlength_software_policies_microsoft_office_16.0_common_security_setminimumpasswordlength_1",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue",
+                                "value": 10
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_cipheralgorithm",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_cipheralgorithm_3",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_cipheralgorithm_software_policies_microsoft_office_16.0_common_security_cipheralgorithm",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "AES"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_cipheralgorithm_software_policies_microsoft_office_16.0_common_security_cipherkeybits",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "256"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_cipheralgorithm_software_policies_microsoft_office_16.0_common_security_contextblocksize",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "256"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location1",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location1_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location1_software_policies_microsoft_office_16.0_common_security_trusted_locations_location1_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "\\\\hlb.helaba.de\\BE5500"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location1_software_policies_microsoft_office_16.0_common_security_trusted_locations_location1_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location1_software_policies_microsoft_office_16.0_common_security_trusted_locations_location1_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location2",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location2_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location2_software_policies_microsoft_office_16.0_common_security_trusted_locations_location2_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "\\\\hlb.helaba.de\\kooperation"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location2_software_policies_microsoft_office_16.0_common_security_trusted_locations_location2_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location2_software_policies_microsoft_office_16.0_common_security_trusted_locations_location2_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location3",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location3_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location3_software_policies_microsoft_office_16.0_common_security_trusted_locations_location3_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "\\\\hlb.helaba.de\\kooperation"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location3_software_policies_microsoft_office_16.0_common_security_trusted_locations_location3_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location3_software_policies_microsoft_office_16.0_common_security_trusted_locations_location3_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location4",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location4_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location4_software_policies_microsoft_office_16.0_common_security_trusted_locations_location4_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "\\\\hlb.helaba.de\\BE4700"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location4_software_policies_microsoft_office_16.0_common_security_trusted_locations_location4_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location4_software_policies_microsoft_office_16.0_common_security_trusted_locations_location4_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location6",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location6_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location6_software_policies_microsoft_office_16.0_common_security_trusted_locations_location6_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "C:\\Program Files (x86)\\Thomson Reuters"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location6_software_policies_microsoft_office_16.0_common_security_trusted_locations_location6_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location6_software_policies_microsoft_office_16.0_common_security_trusted_locations_location6_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location7",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location7_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location7_software_policies_microsoft_office_16.0_common_security_trusted_locations_location7_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "%localappdata%\\Thomson Reuters"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location7_software_policies_microsoft_office_16.0_common_security_trusted_locations_location7_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location7_software_policies_microsoft_office_16.0_common_security_trusted_locations_location7_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location8",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location8_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location8_software_policies_microsoft_office_16.0_common_security_trusted_locations_location8_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "C:\\Program Files (x86)\\Microsoft Office\\Office16\\STARTUP"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location8_software_policies_microsoft_office_16.0_common_security_trusted_locations_location8_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location8_software_policies_microsoft_office_16.0_common_security_trusted_locations_location8_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location9",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location9_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location9_software_policies_microsoft_office_16.0_common_security_trusted_locations_location9_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "%userprofile%\\Safari"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location9_software_policies_microsoft_office_16.0_common_security_trusted_locations_location9_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location9_software_policies_microsoft_office_16.0_common_security_trusted_locations_location9_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location10",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location10_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location10_software_policies_microsoft_office_16.0_common_security_trusted_locations_location10_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "C:\\Program Files (x86)\\MDX Technology Ltd\\MDXT Connect"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location10_software_policies_microsoft_office_16.0_common_security_trusted_locations_location10_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location10_software_policies_microsoft_office_16.0_common_security_trusted_locations_location10_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location11",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location11_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location11_software_policies_microsoft_office_16.0_common_security_trusted_locations_location11_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "C:\\Program Files"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location11_software_policies_microsoft_office_16.0_common_security_trusted_locations_location11_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location11_software_policies_microsoft_office_16.0_common_security_trusted_locations_location11_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location12",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location12_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location12_software_policies_microsoft_office_16.0_common_security_trusted_locations_location12_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "C:\\Program Files (x86)"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location12_software_policies_microsoft_office_16.0_common_security_trusted_locations_location12_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location12_software_policies_microsoft_office_16.0_common_security_trusted_locations_location12_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location13",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location13_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location13_software_policies_microsoft_office_16.0_common_security_trusted_locations_location13_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "C:\\blp"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location13_software_policies_microsoft_office_16.0_common_security_trusted_locations_location13_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location13_software_policies_microsoft_office_16.0_common_security_trusted_locations_location13_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location14",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location14_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location14_software_policies_microsoft_office_16.0_common_security_trusted_locations_location14_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "C:\\MTemp"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location14_software_policies_microsoft_office_16.0_common_security_trusted_locations_location14_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location14_software_policies_microsoft_office_16.0_common_security_trusted_locations_location14_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location15",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location15_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location15_software_policies_microsoft_office_16.0_common_security_trusted_locations_location15_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "\\\\hlb.helaba.de\\anwendungen"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location15_software_policies_microsoft_office_16.0_common_security_trusted_locations_location15_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location15_software_policies_microsoft_office_16.0_common_security_trusted_locations_location15_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location16",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location16_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location16_software_policies_microsoft_office_16.0_common_security_trusted_locations_location16_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "\\\\hlb.helaba.de\\BE5500"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location16_software_policies_microsoft_office_16.0_common_security_trusted_locations_location16_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location16_software_policies_microsoft_office_16.0_common_security_trusted_locations_location16_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location17",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location17_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location17_software_policies_microsoft_office_16.0_common_security_trusted_locations_location17_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "\\\\hlb.helaba.de\\BE6200"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location17_software_policies_microsoft_office_16.0_common_security_trusted_locations_location17_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location17_software_policies_microsoft_office_16.0_common_security_trusted_locations_location17_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location19",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location19_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location19_software_policies_microsoft_office_16.0_common_security_trusted_locations_location19_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "%UserProfile%\\AppData\\Roaming\\Microsoft"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location19_software_policies_microsoft_office_16.0_common_security_trusted_locations_location19_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location19_software_policies_microsoft_office_16.0_common_security_trusted_locations_location19_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location20",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location20_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location20_software_policies_microsoft_office_16.0_common_security_trusted_locations_location20_path",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "\\\\hlb.helaba.de"
+                            }
+                        },
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location20_software_policies_microsoft_office_16.0_common_security_trusted_locations_location20_allowsubfolders",
+                            "choiceSettingValue": {
+                                "value": "user_software_policies_microsoft_office_16.0_common_security_trustcenter_trustedlocations_location20_software_policies_microsoft_office_16.0_common_security_trusted_locations_location20_allowsubfolders_1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_miscellaneous_managedaddins",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_excel_miscellaneous_managedaddins_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_excel_miscellaneous_managedaddins_software_policies_microsoft_office_16.0_excel_resiliency_addinlist",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "MSIP.ExcelAddin=1&#xF000;thinkcell.addin=1&#xF000;TagetikExcelNETClient=1&#xF000;PDFMaker.OfficeAddin=1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_miscellaneous_managedaddins",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_word_miscellaneous_managedaddins_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_word_miscellaneous_managedaddins_software_policies_microsoft_office_16.0_word_resiliency_addinlist",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "MSIP.WordAddin=1&#xF000;PDFMaker.OfficeAddin=1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_miscellaneous_managedaddins",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_powerpoint_miscellaneous_managedaddins_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_powerpoint_miscellaneous_managedaddins_software_policies_microsoft_office_16.0_powerpoint_resiliency_addinlist",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "MSIP.PowerPointAddin=1&#xF000;PDFMaker.OfficeAddin=1"
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "settingInstance": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingInstance",
+                "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_miscellaneous_managedaddins",
+                "choiceSettingValue": {
+                    "value": "user_software_policies_microsoft_office_16.0_outlook_miscellaneous_managedaddins_1",
+                    "children": [
+                        {
+                            "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingInstance",
+                            "settingDefinitionId": "user_software_policies_microsoft_office_16.0_outlook_miscellaneous_managedaddins_software_policies_microsoft_office_16.0_outlook_resiliency_addinlist",
+                            "simpleSettingValue": {
+                                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                                "value": "MSIP.OutlookAddin=1"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}
